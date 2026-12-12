@@ -44,6 +44,7 @@ _ADAPTED_ARCHS: dict[str, str] = {
     "Qwen3XPressModel": "spyre_inference.models.qwen3_dflash:SpyreQwen3XPressForCausalLM",
     "DFlashQwen3XPressModel": "spyre_inference.models.qwen3_dflash:SpyreQwen3XPressForCausalLM",
     "CLIPModel": "spyre_inference.models.clip:SpyreCLIPEmbeddingModel",
+    "SiglipModel": "spyre_inference.models.siglip:SpyreSiglipEmbeddingModel",
     # Vision tower only: upstream builds its language model through the registry, as
     # Gemma4ForCausalLM below.
     "Gemma4ForConditionalGeneration": (
